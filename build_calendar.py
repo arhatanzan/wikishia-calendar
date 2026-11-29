@@ -120,22 +120,16 @@ def create_ics_event(summary: str, event_date: date, source_label: str) -> Event
 
 def main():
     today = date.today()
+    window_start = today - timedelta(days=7)
+    window_end = today + timedelta(days=180)  # Adjust to 365 if total events stay under ~900
+
     current_greg_years = [today.year, today.year + 1]
     current_hijri_year = Gregorian(today.year, today.month, today.day).to_hijri().year
     hijri_years = [current_hijri_year, current_hijri_year + 1]
 
-    cal = Calendar()
-    cal.add("prodid", "-//WikiShia Comprehensive Calendar//EN")
-    cal.add("version", "2.0")
-    cal.add("calscale", "GREGORIAN")
-    cal.add("method", "PUBLISH")
-    cal.add("x-wr-calname", CALENDAR_NAME)
-    cal.add("x-wr-caldesc", f"Auto-updating WikiShia calendar (Hijri offset: {HIJRI_OFFSET_DAYS:+d} days).")
+    collected_events = []  # List of tuples: (target_date, summary, source_label)
 
-    hijri_event_count = 0
-    greg_event_count = 0
-
-    # 1. Fetch and process all individual Hijri day pages
+    # 1. Fetch and process Hijri day pages
     hijri_titles = [f"{month} {day}" for month in HIJRI_MONTHS for day in range(1, 31)]
     hijri_pages = fetch_pages_in_batches(hijri_titles)
 
@@ -152,11 +146,11 @@ def main():
                     target_date = date(g_date.year, g_date.month, g_date.day) + timedelta(days=HIJRI_OFFSET_DAYS)
                 except ValueError:
                     continue
-                for ev_text in events:
-                    cal.add_component(create_ics_event(f"[{day} {month_name}] {ev_text}", target_date, title))
-                    hijri_event_count += 1
+                if window_start <= target_date <= window_end:
+                    for ev_text in events:
+                        collected_events.append((target_date, f"[{day} {month_name}] {ev_text}", title))
 
-    # 2. Fetch and process all individual Gregorian day pages
+    # 2. Fetch and process Gregorian day pages
     if INCLUDE_GREGORIAN_EVENTS:
         greg_titles = [f"{month} {day}" for month, max_d in GREGORIAN_MONTHS for day in range(1, max_d + 1)]
         greg_pages = fetch_pages_in_batches(greg_titles)
@@ -173,19 +167,30 @@ def main():
                         target_date = date(g_year, month_idx, day)
                     except ValueError:
                         continue
-                    for ev_text in events:
-                        cal.add_component(create_ics_event(f"[Gregorian] {ev_text}", target_date, title))
-                        greg_event_count += 1
+                    if window_start <= target_date <= window_end:
+                        for ev_text in events:
+                            collected_events.append((target_date, f"[Gregorian] {ev_text}", title))
+
+    # 3. Sort chronologically so nearest events are always at the top of the ICS file
+    collected_events.sort(key=lambda item: item[0])
+
+    cal = Calendar()
+    cal.add("prodid", "-//WikiShia Comprehensive Calendar//EN")
+    cal.add("version", "2.0")
+    cal.add("calscale", "GREGORIAN")
+    cal.add("method", "PUBLISH")
+    cal.add("x-wr-calname", CALENDAR_NAME)
+    cal.add("x-wr-caldesc", f"Auto-updating WikiShia calendar (Hijri offset: {HIJRI_OFFSET_DAYS:+d} days).")
+
+    for target_date, summary, title in collected_events:
+        cal.add_component(create_ics_event(summary, target_date, title))
 
     with open(OUTPUT_FILE, "wb") as f:
         f.write(cal.to_ical())
 
     print(f"Generated {OUTPUT_FILE}")
-    print(f"Hijri events added: {hijri_event_count}")
-    print(f"Gregorian events added: {greg_event_count}")
-    print(f"Total events: {hijri_event_count + greg_event_count}")
-    print(f"Active hijri_offset_days: {HIJRI_OFFSET_DAYS}")
-
+    print(f"Window: {window_start.isoformat()} to {window_end.isoformat()}")
+    print(f"Total events: {len(collected_events)}")
 
 if __name__ == "__main__":
     main()
