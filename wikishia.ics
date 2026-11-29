@@ -2388,29 +2388,11 @@ DESCRIPTION:Source: WikiShia (Safar 4)\nhttps://en.wikishia.net/view/Safar
  _4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[5 Safar] ‌ 61 AH Martyrdom of Ruqayya\, the daughters of Imam a
- l-Husayn (a)\, in the Ruins of Syria (November 4\, 680 CE).
-DTSTART;VALUE=DATE:20260720
-DTEND;VALUE=DATE:20260721
-UID:c5a6dfd5f3097a00b2a5fcd30857d4fd@wikishia-ics
-DESCRIPTION:Source: WikiShia (Safar 5)\nhttps://en.wikishia.net/view/Safar
- _5
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[5 Safar] 1372 AH - Demise of Muhammad Ali Ma'sumi (October 25\, 1
  952)
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260721
 UID:dd46c5530605bbde8c586803b4415cdd@wikishia-ics
-DESCRIPTION:Source: WikiShia (Safar 5)\nhttps://en.wikishia.net/view/Safar
- _5
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[5 Safar] ‌ 61 AH Martyrdom of Ruqayya\, the daughters of Imam a
- l-Husayn (a)\, in the Ruins of Syria (November 4\, 680 CE).
-DTSTART;VALUE=DATE:20270710
-DTEND;VALUE=DATE:20270711
-UID:28fc7cd0d8868d1194ed9ed017f3deea@wikishia-ics
 DESCRIPTION:Source: WikiShia (Safar 5)\nhttps://en.wikishia.net/view/Safar
  _5
 END:VEVENT
@@ -5742,6 +5724,15 @@ DESCRIPTION:Source: WikiShia (Rabi' I 30)\nhttps://en.wikishia.net/view/Ra
  bi'_I_30
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[1 Rabi' II] 1322 AH - Demise of 'Ali b. Fath Allah Nahawandi (Jun
+ e 15\, 1904)
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+UID:8bcf193ffd8f13e752eb24d4a0b44672@wikishia-ics
+DESCRIPTION:Source: WikiShia (Rabi' II 1)\nhttps://en.wikishia.net/view/Ra
+ bi'_II_1
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[1 Rabi' II] 1340 AH - Demise of Mirza Kuchak Khan Jangali (Decemb
  er 2\, 1921)
 DTSTART;VALUE=DATE:20260913
@@ -5765,6 +5756,15 @@ SUMMARY:[1 Rabi' II] 1445 AH - The Massacre of al-Ahli Arab Hospital in Ga
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 UID:df1d8af195785b956277c048259df007@wikishia-ics
+DESCRIPTION:Source: WikiShia (Rabi' II 1)\nhttps://en.wikishia.net/view/Ra
+ bi'_II_1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1 Rabi' II] 1322 AH - Demise of 'Ali b. Fath Allah Nahawandi (Jun
+ e 15\, 1904)
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+UID:7a382e382bceabafc53059613b8f77c7@wikishia-ics
 DESCRIPTION:Source: WikiShia (Rabi' II 1)\nhttps://en.wikishia.net/view/Ra
  bi'_II_1
 END:VEVENT
@@ -6010,78 +6010,6 @@ DTEND;VALUE=DATE:20270910
 UID:18b0754cf56cba8eebe55f5e646f9413@wikishia-ics
 DESCRIPTION:Source: WikiShia (Rabi' II 7)\nhttps://en.wikishia.net/view/Ra
  bi'_II_7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[8 Rabi' II] 232 AH – Birth of Imam al-Hasan al-Askari (a)\, the
-  eleventh Imam of Twelver Shi'a\, (December 2\, 846 CE)
-DTSTART;VALUE=DATE:20260920
-DTEND;VALUE=DATE:20260921
-UID:0bd363ee60189273cf0b0c4a00003685@wikishia-ics
-DESCRIPTION:Source: WikiShia (Rabi' II 8)\nhttps://en.wikishia.net/view/Ra
- bi'_II_8
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[8 Rabi' II] 1268 AH – Birth of Sayyid Murtada Kishmiri (January
-  31\, 1852)
-DTSTART;VALUE=DATE:20260920
-DTEND;VALUE=DATE:20260921
-UID:d1397758af8e7926576bc7d874e9cec8@wikishia-ics
-DESCRIPTION:Source: WikiShia (Rabi' II 8)\nhttps://en.wikishia.net/view/Ra
- bi'_II_8
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[8 Rabi' II] 1339 AH – Demise of Shaykh al-Shari'a Isfahani (Dec
- ember 20\, 1920)
-DTSTART;VALUE=DATE:20260920
-DTEND;VALUE=DATE:20260921
-UID:e8694fcb2bad221cd4d093f3c6d69436@wikishia-ics
-DESCRIPTION:Source: WikiShia (Rabi' II 8)\nhttps://en.wikishia.net/view/Ra
- bi'_II_8
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[8 Rabi' II] 1423 AH – Demise of Sa'id Akhtar Rizvi\, founder of
-  the first Shi'ite mission community in Africa (June 19\, 2002)
-DTSTART;VALUE=DATE:20260920
-DTEND;VALUE=DATE:20260921
-UID:8fb4f12a5aa8c7878ed3de8171202d67@wikishia-ics
-DESCRIPTION:Source: WikiShia (Rabi' II 8)\nhttps://en.wikishia.net/view/Ra
- bi'_II_8
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[8 Rabi' II] 232 AH – Birth of Imam al-Hasan al-Askari (a)\, the
-  eleventh Imam of Twelver Shi'a\, (December 2\, 846 CE)
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
-UID:9b33dca92203f0bc5caa3407677c9215@wikishia-ics
-DESCRIPTION:Source: WikiShia (Rabi' II 8)\nhttps://en.wikishia.net/view/Ra
- bi'_II_8
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[8 Rabi' II] 1268 AH – Birth of Sayyid Murtada Kishmiri (January
-  31\, 1852)
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
-UID:e87eea59d778c08104a542b0bb22259a@wikishia-ics
-DESCRIPTION:Source: WikiShia (Rabi' II 8)\nhttps://en.wikishia.net/view/Ra
- bi'_II_8
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[8 Rabi' II] 1339 AH – Demise of Shaykh al-Shari'a Isfahani (Dec
- ember 20\, 1920)
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
-UID:576e7fca662504ae0db9caa692246dc2@wikishia-ics
-DESCRIPTION:Source: WikiShia (Rabi' II 8)\nhttps://en.wikishia.net/view/Ra
- bi'_II_8
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[8 Rabi' II] 1423 AH – Demise of Sa'id Akhtar Rizvi\, founder of
-  the first Shi'ite mission community in Africa (June 19\, 2002)
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
-UID:0c7f2c0a3acdc961510103f40200c1e9@wikishia-ics
-DESCRIPTION:Source: WikiShia (Rabi' II 8)\nhttps://en.wikishia.net/view/Ra
- bi'_II_8
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[9 Rabi' II] 1304 AH – Demise of Sayyid Haydar b. Sulayman al-Hi
@@ -6437,6 +6365,15 @@ DESCRIPTION:Source: WikiShia (Rabi' II 16)\nhttps://en.wikishia.net/view/R
  abi'_II_16
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[16 Rabi' II] 456 AH – Demise of 'Abd al-Karim b. Hawazin al-Qus
+ hayri (April 7\, 1064 CE)
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+UID:cab1e29407baa719817e0630fc8243f7@wikishia-ics
+DESCRIPTION:Source: WikiShia (Rabi' II 16)\nhttps://en.wikishia.net/view/R
+ abi'_II_16
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[16 Rabi' II] 1440 AH – Demise of Sayyid Mahmoud Hashemi Shahrou
  di (December 24\, 2018 CE)
 DTSTART;VALUE=DATE:20260928
@@ -6451,6 +6388,15 @@ SUMMARY:[16 Rabi' II] Punishment of Thamud\, people of the prophet Salih\,
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 UID:37677b4a7757f96523bec8b436f6cb75@wikishia-ics
+DESCRIPTION:Source: WikiShia (Rabi' II 16)\nhttps://en.wikishia.net/view/R
+ abi'_II_16
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[16 Rabi' II] 456 AH – Demise of 'Abd al-Karim b. Hawazin al-Qus
+ hayri (April 7\, 1064 CE)
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+UID:7c6a5061055186a58b64f4570725c313@wikishia-ics
 DESCRIPTION:Source: WikiShia (Rabi' II 16)\nhttps://en.wikishia.net/view/R
  abi'_II_16
 END:VEVENT
@@ -6554,6 +6500,24 @@ DESCRIPTION:Source: WikiShia (Rabi' II 18)\nhttps://en.wikishia.net/view/R
  abi'_II_18
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[19 Rabi' II] 1180 AH – Birth of Muhammad Ibrahim Khurasani (Sep
+ tember 24\, 1766)
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+UID:8e4ad3da9ccb5bf005baef310c7a9234@wikishia-ics
+DESCRIPTION:Source: WikiShia (Rabi' II 19)\nhttps://en.wikishia.net/view/R
+ abi'_II_19
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[19 Rabi' II] 1180 AH – Birth of Muhammad Ibrahim Khurasani (Sep
+ tember 24\, 1766)
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+UID:341828b46acefbb3a30b6d779b0e4d8e@wikishia-ics
+DESCRIPTION:Source: WikiShia (Rabi' II 19)\nhttps://en.wikishia.net/view/R
+ abi'_II_19
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[20 Rabi' II] 1329 AH – Birth of Muhammad Taqi Danishpazhuh (Apr
  il 20\, 1911 CE)
 DTSTART;VALUE=DATE:20261002
@@ -6653,6 +6617,15 @@ DESCRIPTION:Source: WikiShia (Rabi' II 22)\nhttps://en.wikishia.net/view/R
  abi'_II_22
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[22 Rabi' II] 1091 AH – Demise of Mulla Muhsin Fayd Kashani (May
+  22\, 1680)
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+UID:f28785b25250f0cc84af86f81fc995fc@wikishia-ics
+DESCRIPTION:Source: WikiShia (Rabi' II 22)\nhttps://en.wikishia.net/view/R
+ abi'_II_22
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[22 Rabi' II] 1262 AH – Birth of Muhammad Taqi Razi known as "Aq
  a Najafi"\, one of the combatants of Tobacco Movement in Iran (April 19\, 
  1846)
@@ -6677,6 +6650,15 @@ SUMMARY:[22 Rabi' II] 296 AH – Demise of Musa al-Mubarqa'\, son of Imam
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 UID:cdad22dfbf936ac3838f1313b9e06fdf@wikishia-ics
+DESCRIPTION:Source: WikiShia (Rabi' II 22)\nhttps://en.wikishia.net/view/R
+ abi'_II_22
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[22 Rabi' II] 1091 AH – Demise of Mulla Muhsin Fayd Kashani (May
+  22\, 1680)
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+UID:4eabfde0e91da90246c132fc371e7240@wikishia-ics
 DESCRIPTION:Source: WikiShia (Rabi' II 22)\nhttps://en.wikishia.net/view/R
  abi'_II_22
 END:VEVENT
@@ -7960,26 +7942,6 @@ DESCRIPTION:Source: WikiShia (Jumada I 13)\nhttps://en.wikishia.net/view/J
  umada_I_13
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[14 Jumada I] 1312 AH - Demise of Mulla Isma'il Sabziwari\, a Shi'
- a preacher and one of the students of Mulla Hadi Sabziwari. (November 13\,
-  1894)
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-UID:4da54969cbff2a264ac607ca6493a02c@wikishia-ics
-DESCRIPTION:Source: WikiShia (Jumada I 14)\nhttps://en.wikishia.net/view/J
- umada_I_14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[14 Jumada I] 1312 AH - Demise of Mulla Isma'il Sabziwari\, a Shi'
- a preacher and one of the students of Mulla Hadi Sabziwari. (November 13\,
-  1894)
-DTSTART;VALUE=DATE:20271015
-DTEND;VALUE=DATE:20271016
-UID:c9729370bdd5eac1ee1b513dbd941216@wikishia-ics
-DESCRIPTION:Source: WikiShia (Jumada I 14)\nhttps://en.wikishia.net/view/J
- umada_I_14
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[15 Jumada I] 38 AH – Birth of Imam al-Sajjad (a) according to s
  ome accounts (October 19\, 658 CE)
 DTSTART;VALUE=DATE:20261027
@@ -8092,6 +8054,15 @@ DESCRIPTION:Source: WikiShia (Jumada I 16)\nhttps://en.wikishia.net/view/J
  umada_I_16
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[17 Jumada I] 1285 AH - Birth of Sayyid Muhammad 'Ali Shah 'Abd al
+ -'Azimi\, a jurist and professor of Najaf seminary. (September 5\, 1868)
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+UID:b07ddc47303a42177867e4a123c6327e@wikishia-ics
+DESCRIPTION:Source: WikiShia (Jumada I 17)\nhttps://en.wikishia.net/view/J
+ umada_I_17
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[17 Jumada I] 1437 AH - Demise of Mirza Muhammad Athar\, known as 
  "Khatib-i Akbar" of India. (February 26\, 2016)
 DTSTART;VALUE=DATE:20261029
@@ -8107,6 +8078,15 @@ SUMMARY:[17 Jumada I] 1442 AH - Demise of Muhammad Taqi Misbah Yazdi\, a m
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 UID:c559541310c71a0de17db7d91f485e24@wikishia-ics
+DESCRIPTION:Source: WikiShia (Jumada I 17)\nhttps://en.wikishia.net/view/J
+ umada_I_17
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[17 Jumada I] 1285 AH - Birth of Sayyid Muhammad 'Ali Shah 'Abd al
+ -'Azimi\, a jurist and professor of Najaf seminary. (September 5\, 1868)
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+UID:24b389d7215baf2e05dd5919b915caca@wikishia-ics
 DESCRIPTION:Source: WikiShia (Jumada I 17)\nhttps://en.wikishia.net/view/J
  umada_I_17
 END:VEVENT
@@ -10044,11 +10024,47 @@ DESCRIPTION:Source: WikiShia (Jumada II 15)\nhttps://en.wikishia.net/view/
  Jumada_II_15
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[16 Jumada II] 1400 AH - Martyrdom of Sayyid Hasan Shirazi (May 2
+ \, 1980)
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+UID:e4dd1b17496c5f6a6878a5c525663fcd@wikishia-ics
+DESCRIPTION:Source: WikiShia (Jumada II 16)\nhttps://en.wikishia.net/view/
+ Jumada_II_16
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[16 Jumada II] 1400 AH - Martyrdom of Sayyid Hasan Shirazi (May 2
+ \, 1980)
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+UID:3c3b75d55f1befc77a4688d856fd884f@wikishia-ics
+DESCRIPTION:Source: WikiShia (Jumada II 16)\nhttps://en.wikishia.net/view/
+ Jumada_II_16
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[17 Jumada II] 1377 AH - Demise of Sayyid Jawad Al 'Ali Shahrudi (
+ January 9\, 1958)
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+UID:e8c5c4a698f8802aab390a5eda8d53aa@wikishia-ics
+DESCRIPTION:Source: WikiShia (Jumada II 17)\nhttps://en.wikishia.net/view/
+ Jumada_II_17
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[17 Jumada II] 1391 AH - Demise of Sayyid 'Ali Akbar Qarabaghi for
  mer member of the Assembly of Experts in Iran (August 10\, 1971)
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 UID:4c96c6db9023e014ba0208691f480fab@wikishia-ics
+DESCRIPTION:Source: WikiShia (Jumada II 17)\nhttps://en.wikishia.net/view/
+ Jumada_II_17
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[17 Jumada II] 1377 AH - Demise of Sayyid Jawad Al 'Ali Shahrudi (
+ January 9\, 1958)
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+UID:da8bb46da18258da6f6f9df2a9ca4cfe@wikishia-ics
 DESCRIPTION:Source: WikiShia (Jumada II 17)\nhttps://en.wikishia.net/view/
  Jumada_II_17
 END:VEVENT
@@ -10408,6 +10424,15 @@ DESCRIPTION:Source: WikiShia (Jumada II 22)\nhttps://en.wikishia.net/view/
  Jumada_II_22
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[23 Jumada II] 1340 AH - Demise of Mulla Habib Allah Kashani (Febr
+ uary 21\, 1922)
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+UID:dcfe8d588cd70bbbed31977d54216b4d@wikishia-ics
+DESCRIPTION:Source: WikiShia (Jumada II 23)\nhttps://en.wikishia.net/view/
+ Jumada_II_23
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[23 Jumada II] 1380 AH - Demise of Sayyid Hashim Najafabadi Mirdam
  adi (December 13\, 1960)
 DTSTART;VALUE=DATE:20261204
@@ -10422,6 +10447,15 @@ SUMMARY:[23 Jumada II] 1416 AH - Demise of Ghulam Husayn Ja'fari Hamadani
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 UID:3d4fdbc57b3a46504971e451b3be82f0@wikishia-ics
+DESCRIPTION:Source: WikiShia (Jumada II 23)\nhttps://en.wikishia.net/view/
+ Jumada_II_23
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[23 Jumada II] 1340 AH - Demise of Mulla Habib Allah Kashani (Febr
+ uary 21\, 1922)
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+UID:89396ae6a4f8b75b651cd9f079a0ae79@wikishia-ics
 DESCRIPTION:Source: WikiShia (Jumada II 23)\nhttps://en.wikishia.net/view/
  Jumada_II_23
 END:VEVENT
@@ -11260,6 +11294,24 @@ DESCRIPTION:Source: WikiShia (Rajab 8)\nhttps://en.wikishia.net/view/Rajab
  _8
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[9 Rajab] 1308 AH - Demise of al-Shaykh Muhammad Hasan Al Yasin (F
+ ebruary 18\, 1891)
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+UID:a9a12359cd35ffca8e81a1cad148f10b@wikishia-ics
+DESCRIPTION:Source: WikiShia (Rajab 9)\nhttps://en.wikishia.net/view/Rajab
+ _9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[9 Rajab] 1308 AH - Demise of al-Shaykh Muhammad Hasan Al Yasin (F
+ ebruary 18\, 1891)
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+UID:3d1a32e32cf118d576570f50606e600a@wikishia-ics
+DESCRIPTION:Source: WikiShia (Rajab 9)\nhttps://en.wikishia.net/view/Rajab
+ _9
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[10 Rajab] 195 AH - Birth of Imam al-Jawad (a) (April 8\, 811)
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -11292,24 +11344,6 @@ DTEND;VALUE=DATE:20271210
 UID:afe9bf669613d75edd1dbfc00d64c0f3@wikishia-ics
 DESCRIPTION:Source: WikiShia (Rajab 10)\nhttps://en.wikishia.net/view/Raja
  b_10
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[11 Rajab] 1339 AH - Birth of Husayn Wahid Khurasani (March 21\, 1
- 921) in Nishapur
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-UID:21e872adc77e86ee27508fce4ca5a3e8@wikishia-ics
-DESCRIPTION:Source: WikiShia (Rajab 11)\nhttps://en.wikishia.net/view/Raja
- b_11
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[11 Rajab] 1339 AH - Birth of Husayn Wahid Khurasani (March 21\, 1
- 921) in Nishapur
-DTSTART;VALUE=DATE:20271210
-DTEND;VALUE=DATE:20271211
-UID:1be0e1a616485e2f34d6e73d8b665a5f@wikishia-ics
-DESCRIPTION:Source: WikiShia (Rajab 11)\nhttps://en.wikishia.net/view/Raja
- b_11
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[12 Rajab] 36 AH - Selecting Kufa as the capital of Imam Ali's gov
@@ -13916,16 +13950,6 @@ DESCRIPTION:Source: WikiShia (Sha'ban 24)\nhttps://en.wikishia.net/view/Sh
  a'ban_24
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[24 Sha'ban] ‌ 1401 AH - Terrorist attack on Sayyid Ali Khamenei
-  in which he suffered severe injuries in his chest and right hand. (June 2
- 7\, 1981)
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-UID:a74b9849a7ae8f5da81e49c1cf9a69f2@wikishia-ics
-DESCRIPTION:Source: WikiShia (Sha'ban 24)\nhttps://en.wikishia.net/view/Sh
- a'ban_24
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[24 Sha'ban] 1420 AH - Demise of Sayyid Ibrahim 'Alam al-Huda Sabz
  iwari (December 3\, 1999)
 DTSTART;VALUE=DATE:20270202
@@ -13951,16 +13975,6 @@ SUMMARY:[24 Sha'ban] 1312 AH - Demise of Mirza Muhammad Hasan Shirazi\, a
 DTSTART;VALUE=DATE:20280122
 DTEND;VALUE=DATE:20280123
 UID:c2a8f94964db3641674d758cd19cc27e@wikishia-ics
-DESCRIPTION:Source: WikiShia (Sha'ban 24)\nhttps://en.wikishia.net/view/Sh
- a'ban_24
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[24 Sha'ban] ‌ 1401 AH - Terrorist attack on Sayyid Ali Khamenei
-  in which he suffered severe injuries in his chest and right hand. (June 2
- 7\, 1981)
-DTSTART;VALUE=DATE:20280122
-DTEND;VALUE=DATE:20280123
-UID:1d3bae12cbf35bb9cbbbace7ef9d47fd@wikishia-ics
 DESCRIPTION:Source: WikiShia (Sha'ban 24)\nhttps://en.wikishia.net/view/Sh
  a'ban_24
 END:VEVENT
@@ -23661,15 +23675,6 @@ DESCRIPTION:Source: WikiShia (Dhu l-Qa'da 15)\nhttps://en.wikishia.net/vie
  w/Dhu_l-Qa'da_15
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[15 Dhu l-Qa'da] ‌ 1372 AH - Demise of Radi Al Yasin (July 27\, 
- 1953)
-DTSTART;VALUE=DATE:20270423
-DTEND;VALUE=DATE:20270424
-UID:12f494f6f9f9091531443442616145bb@wikishia-ics
-DESCRIPTION:Source: WikiShia (Dhu l-Qa'da 15)\nhttps://en.wikishia.net/vie
- w/Dhu_l-Qa'da_15
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[15 Dhu l-Qa'da] 1263 AH - Demise of Muhammad Taqi Baraghani (Octo
  ber 25\, 1847)
 DTSTART;VALUE=DATE:20280411
@@ -23693,15 +23698,6 @@ SUMMARY:[15 Dhu l-Qa'da] 1279 AH - Birth of Hasan 'Ali Nukhudaki (May 4\,
 DTSTART;VALUE=DATE:20280411
 DTEND;VALUE=DATE:20280412
 UID:19cd305061eafabd0dfa15ba140092f2@wikishia-ics
-DESCRIPTION:Source: WikiShia (Dhu l-Qa'da 15)\nhttps://en.wikishia.net/vie
- w/Dhu_l-Qa'da_15
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[15 Dhu l-Qa'da] ‌ 1372 AH - Demise of Radi Al Yasin (July 27\, 
- 1953)
-DTSTART;VALUE=DATE:20280411
-DTEND;VALUE=DATE:20280412
-UID:16dfb751c181ec027ef54c17fda12956@wikishia-ics
 DESCRIPTION:Source: WikiShia (Dhu l-Qa'da 15)\nhttps://en.wikishia.net/vie
  w/Dhu_l-Qa'da_15
 END:VEVENT
@@ -32674,29 +32670,11 @@ DESCRIPTION:Source: WikiShia (March 21)\nhttps://en.wikishia.net/view/Marc
  h_21
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Gregorian] 1921 CE - Birth of Husayn Wahid Khurasani in Nishapur
- \, (Rajab 11\, 1339)
-DTSTART;VALUE=DATE:20260321
-DTEND;VALUE=DATE:20260322
-UID:c05e3173ba96a0519051d25eaa3e3fd2@wikishia-ics
-DESCRIPTION:Source: WikiShia (March 21)\nhttps://en.wikishia.net/view/Marc
- h_21
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Gregorian] 2011 CE - Demise of Muhammad Sadiqi Tihrani (Rabi' II 
  15\, 1432)
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 UID:4702474df6d2a3084a0379120129f26a@wikishia-ics
-DESCRIPTION:Source: WikiShia (March 21)\nhttps://en.wikishia.net/view/Marc
- h_21
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Gregorian] 1921 CE - Birth of Husayn Wahid Khurasani in Nishapur
- \, (Rajab 11\, 1339)
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
-UID:359f89dab8f9a84aef53e754878c436b@wikishia-ics
 DESCRIPTION:Source: WikiShia (March 21)\nhttps://en.wikishia.net/view/Marc
  h_21
 END:VEVENT
@@ -33141,6 +33119,15 @@ DESCRIPTION:Source: WikiShia (March 27)\nhttps://en.wikishia.net/view/Marc
  h_27
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Gregorian] 670 CE - Martyrdom of Imam al-Hasan (a) (Safar 28\, 50
+  AH)
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+UID:873ac36078483720e7360f3ab2af8666@wikishia-ics
+DESCRIPTION:Source: WikiShia (March 27)\nhttps://en.wikishia.net/view/Marc
+ h_27
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Gregorian] 974 CE – Death of Qadi Nu'man (Jumada II 29\, 363 AH
  )
 DTSTART;VALUE=DATE:20260327
@@ -33164,6 +33151,15 @@ SUMMARY:[Gregorian] 645 CE - Conquest of Kerman during the caliphate of 'U
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 UID:a5842a49c2e94f4e09a78f9d7198174e@wikishia-ics
+DESCRIPTION:Source: WikiShia (March 27)\nhttps://en.wikishia.net/view/Marc
+ h_27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Gregorian] 670 CE - Martyrdom of Imam al-Hasan (a) (Safar 28\, 50
+  AH)
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+UID:72a650122774faaae4afcc466f598b21@wikishia-ics
 DESCRIPTION:Source: WikiShia (March 27)\nhttps://en.wikishia.net/view/Marc
  h_27
 END:VEVENT
@@ -34429,6 +34425,16 @@ DESCRIPTION:Source: WikiShia (April 21)\nhttps://en.wikishia.net/view/Apri
  l_21
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Gregorian] 1926 CE – The second Demolition of al-Baqi' (shrines
+  of Shi'a Imams) by the Wahhabis took place in Yawm al-Hadm. (Shawwal 8\, 
+ 1344 AH)
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+UID:684841a3c0460dedb495dae7534725b5@wikishia-ics
+DESCRIPTION:Source: WikiShia (April 21)\nhttps://en.wikishia.net/view/Apri
+ l_21
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Gregorian] 1998 CE - Martyrdom of Murtada Najafi Burujirdi (Dhu l
  -Hijja 23\, 1418)
 DTSTART;VALUE=DATE:20260421
@@ -34472,6 +34478,16 @@ SUMMARY:[Gregorian] 1903 CE - Birth of Rida Madani Kashani (Muharram 23\,
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 UID:7c2831e69310fadc99a6be0c67628809@wikishia-ics
+DESCRIPTION:Source: WikiShia (April 21)\nhttps://en.wikishia.net/view/Apri
+ l_21
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Gregorian] 1926 CE – The second Demolition of al-Baqi' (shrines
+  of Shi'a Imams) by the Wahhabis took place in Yawm al-Hadm. (Shawwal 8\, 
+ 1344 AH)
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+UID:acb21f0cd4dccaa332c7ff4dcbe434e9@wikishia-ics
 DESCRIPTION:Source: WikiShia (April 21)\nhttps://en.wikishia.net/view/Apri
  l_21
 END:VEVENT
@@ -35887,14 +35903,6 @@ UID:4447ea0556953b5408b4c5b527836dc3@wikishia-ics
 DESCRIPTION:Source: WikiShia (May 24)\nhttps://en.wikishia.net/view/May_24
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Gregorian] ‌ 1982 CE - Liberation of Khorramshahr after being o
- ccupied by Saddam Hussein (Rajab 30\, 1402)
-DTSTART;VALUE=DATE:20260524
-DTEND;VALUE=DATE:20260525
-UID:721e9cf99675e69593fb3c9a90926cac@wikishia-ics
-DESCRIPTION:Source: WikiShia (May 24)\nhttps://en.wikishia.net/view/May_24
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Gregorian] 632 CE - Assignment of Usama by the Prophet (s) to pre
  pare the army for war against Roman Empire (Safar 27\, 11)
 DTSTART;VALUE=DATE:20270524
@@ -35908,14 +35916,6 @@ SUMMARY:[Gregorian] 1926 CE - Demise of 'Abd al-Jawad Adib Nishaburi (Dhu
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 UID:5e922254ee457e08717f334ce96e1d7c@wikishia-ics
-DESCRIPTION:Source: WikiShia (May 24)\nhttps://en.wikishia.net/view/May_24
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Gregorian] ‌ 1982 CE - Liberation of Khorramshahr after being o
- ccupied by Saddam Hussein (Rajab 30\, 1402)
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270525
-UID:052050c2947adaf2efe0839d38c4be25@wikishia-ics
 DESCRIPTION:Source: WikiShia (May 24)\nhttps://en.wikishia.net/view/May_24
 END:VEVENT
 BEGIN:VEVENT
@@ -38069,32 +38069,12 @@ DESCRIPTION:Source: WikiShia (June 27)\nhttps://en.wikishia.net/view/June_
  27
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Gregorian] ‌ 1981 CE - Terrorist attack on Sayyid Ali Khamenei 
- in which he suffered severe injuries in his chest and right hand. (Sha'ban
-  24\, 1401)
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-UID:533d5f708fd230608e5800ddd43c38a3@wikishia-ics
-DESCRIPTION:Source: WikiShia (June 27)\nhttps://en.wikishia.net/view/June_
- 27
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Gregorian] 1908 CE - Uprising of Tabriz under the leadership of S
  attar Khan and Baqir Khan during the Constitutional Movement in Iran. (Jum
  ada I 27\, 1326)
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 UID:2f46f46916c3c479ffb6effac5050170@wikishia-ics
-DESCRIPTION:Source: WikiShia (June 27)\nhttps://en.wikishia.net/view/June_
- 27
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Gregorian] ‌ 1981 CE - Terrorist attack on Sayyid Ali Khamenei 
- in which he suffered severe injuries in his chest and right hand. (Sha'ban
-  24\, 1401)
-DTSTART;VALUE=DATE:20270627
-DTEND;VALUE=DATE:20270628
-UID:624fcae3bfba67f4a7bf0439aa1d6b02@wikishia-ics
 DESCRIPTION:Source: WikiShia (June 27)\nhttps://en.wikishia.net/view/June_
  27
 END:VEVENT
