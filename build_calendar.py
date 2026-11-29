@@ -1,16 +1,23 @@
 import hashlib
+import json
 import re
 from datetime import date, timedelta
+from pathlib import Path
 import requests
 from hijridate import Hijri, Gregorian
 from icalendar import Calendar, Event
 
-# Configuration
+# Load central configuration
+CONFIG_PATH = Path(__file__).parent / "config.json"
+with open(CONFIG_PATH, "r", encoding="utf-8") as cfg_file:
+    CONFIG = json.load(cfg_file)
+
 API_URL = "https://en.wikishia.net/w/api.php"
 HEADERS = {"User-Agent": "WikiShiaCalendarBot/1.0 (Personal ICS Generator)"}
-HIJRI_OFFSET_DAYS = 0  # Set to +1 or -1 if local moonsighting differs from Umm al-Qura
-INCLUDE_GREGORIAN_EVENTS = True  # Set to False to include only Hijri-anchored events
-OUTPUT_FILE = "wikishia.ics"
+HIJRI_OFFSET_DAYS = int(CONFIG.get("hijri_offset_days", 0))
+INCLUDE_GREGORIAN_EVENTS = bool(CONFIG.get("include_gregorian_events", True))
+CALENDAR_NAME = CONFIG.get("calendar_name", "WikiShia All Events")
+OUTPUT_FILE = CONFIG.get("output_file", "wikishia.ics")
 
 GREGORIAN_MONTHS = [
     ("January", 31), ("February", 29), ("March", 31), ("April", 30),
@@ -27,18 +34,12 @@ HIJRI_MONTHS = [
 
 def clean_wikitext(text: str) -> str:
     """Strip MediaWiki links, formatting, references, and templates."""
-    # Remove <ref>...</ref> and self-closing <ref .../>
     text = re.sub(r"<ref[^>]*>.*?</ref>", "", text, flags=re.DOTALL)
     text = re.sub(r"<ref[^>]*/>", "", text)
-    # Remove HTML tags
     text = re.sub(r"<[^>]+>", "", text)
-    # Remove templates {{...}}
     text = re.sub(r"\{\{[^{}]*\}\}", "", text)
-    # Convert [[Target|Display]] -> Display, and [[Target]] -> Target
     text = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]+)\]\]", r"\1", text)
-    # Remove bold/italic quotes
     text = text.replace("'''", "").replace("''", "")
-    # Collapse whitespace
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -49,7 +50,6 @@ def extract_events(wikitext: str) -> list[str]:
         stripped = line.strip()
         if stripped.startswith("*") and not stripped.startswith("**"):
             cleaned = clean_wikitext(stripped.lstrip("*").strip())
-            # Filter out navigation/category/empty artifacts
             if len(cleaned) > 8 and not cleaned.lower().startswith("category:"):
                 events.append(cleaned)
     return events
@@ -104,8 +104,8 @@ def main():
     cal = Calendar()
     cal.add("prodid", "-//WikiShia Comprehensive Calendar//EN")
     cal.add("version", "2.0")
-    cal.add("x-wr-calname", "WikiShia All Events")
-    cal.add("x-wr-caldesc", "Auto-updating comprehensive Hijri and Gregorian Shia historical dates from WikiShia.")
+    cal.add("x-wr-calname", CALENDAR_NAME)
+    cal.add("x-wr-caldesc", f"Auto-updating WikiShia calendar (Hijri offset: {HIJRI_OFFSET_DAYS:+d} days).")
 
     # 1. Fetch and process Hijri day pages
     hijri_titles = [f"{month} {day}" for month in HIJRI_MONTHS for day in range(1, 31)]
@@ -123,7 +123,6 @@ def main():
                     g_date = Hijri(h_year, month_idx, day).to_gregorian()
                     target_date = date(g_date.year, g_date.month, g_date.day) + timedelta(days=HIJRI_OFFSET_DAYS)
                 except ValueError:
-                    # Skip day 30 in 29-day lunar months
                     continue
                 for ev_text in events:
                     cal.add_component(create_ics_event(f"[{day} {month_name}] {ev_text}", target_date, title))
@@ -144,14 +143,13 @@ def main():
                     try:
                         target_date = date(g_year, month_idx, day)
                     except ValueError:
-                        # Skip Feb 29 on non-leap years
                         continue
                     for ev_text in events:
                         cal.add_component(create_ics_event(f"[Gregorian] {ev_text}", target_date, title))
 
     with open(OUTPUT_FILE, "wb") as f:
         f.write(cal.to_ical())
-    print(f"Successfully generated {OUTPUT_FILE}")
+    print(f"Generated {OUTPUT_FILE} with hijri_offset_days={HIJRI_OFFSET_DAYS}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,6 @@
+{
+  "hijri_offset_days": 1,
+  "include_gregorian_events": true,
+  "calendar_name": "WikiShia All Events",
+  "output_file": "wikishia.ics"
+}

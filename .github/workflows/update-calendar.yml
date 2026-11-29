@@ -2,8 +2,11 @@ name: Update WikiShia Calendar
 
 on:
   schedule:
-    - cron: "0 0 * * 0"  # Runs weekly on Sunday at 00:00 UTC
-  workflow_dispatch:      # Allows manual execution from GitHub Actions tab
+    - cron: "0 0 * * 0"  # Weekly on Sunday at 00:00 UTC
+  push:
+    paths:
+      - "config.json"    # Auto-rebuild immediately when offset changes
+  workflow_dispatch:     # Manual trigger
 
 permissions:
   contents: write
