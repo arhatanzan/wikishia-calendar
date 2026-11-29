@@ -1,7 +1,7 @@
 import hashlib
 import json
 import re
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import requests
 from hijridate import Hijri, Gregorian
@@ -66,6 +66,8 @@ def extract_events(wikitext: str) -> list[str]:
         if is_list_item or is_year_line:
             raw_text = re.sub(r"^[-*•–—]\s*", "", stripped)
             cleaned = clean_wikitext(raw_text)
+            if "day of the year in the conventional" in cleaned.lower():
+                continue
             if len(cleaned) > 8 and not cleaned.lower().startswith("category:"):
                 events.append(cleaned)
 
@@ -101,10 +103,11 @@ def fetch_pages_in_batches(titles: list[str], batch_size: int = 50) -> dict[str,
 
 
 def create_ics_event(summary: str, event_date: date, source_label: str) -> Event:
-    """Create a deterministic all-day VEVENT."""
+    """Create a deterministic, RFC 5545 compliant all-day VEVENT."""
     ev = Event()
     uid_hash = hashlib.md5(f"{event_date.isoformat()}-{summary}".encode("utf-8")).hexdigest()
     ev.add("uid", f"{uid_hash}@wikishia-ics")
+    ev.add("dtstamp", datetime.now(timezone.utc))
     ev.add("summary", summary)
     ev.add("dtstart", event_date)
     ev.add("dtend", event_date + timedelta(days=1))
@@ -124,6 +127,8 @@ def main():
     cal = Calendar()
     cal.add("prodid", "-//WikiShia Comprehensive Calendar//EN")
     cal.add("version", "2.0")
+    cal.add("calscale", "GREGORIAN")
+    cal.add("method", "PUBLISH")
     cal.add("x-wr-calname", CALENDAR_NAME)
     cal.add("x-wr-caldesc", f"Auto-updating WikiShia calendar (Hijri offset: {HIJRI_OFFSET_DAYS:+d} days).")
 
