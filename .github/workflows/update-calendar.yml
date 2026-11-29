@@ -5,14 +5,16 @@ on:
     - cron: "0 0 * * 0"  # Weekly on Sunday at 00:00 UTC
   push:
     paths:
-      - "config.json"    # Auto-rebuild immediately when offset changes
-  workflow_dispatch:     # Manual trigger
+      - "config.json"
+      - "build_calendar.py"
+      - "tests/**"
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build-ics:
+  test-and-build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -26,8 +28,22 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Run automated unit tests
+        run: pytest -v
+
       - name: Generate wikishia.ics
         run: python build_calendar.py
+
+      - name: Validate generated ICS integrity
+        run: |
+          python -c "
+          from icalendar import Calendar
+          with open('wikishia.ics', 'rb') as f:
+              cal = Calendar.from_ical(f.read())
+          events = [c for c in cal.walk() if c.name == 'VEVENT']
+          print(f'Validated VEVENT count: {len(events)}')
+          assert len(events) >= 500, f'Event count too low: {len(events)}'
+          "
 
       - name: Commit and push updated ICS
         run: |
