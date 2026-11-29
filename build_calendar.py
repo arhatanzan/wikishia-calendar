@@ -43,12 +43,55 @@ def clean_wikitext(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def extract_events(wikitext: str) -> list[str]:
-    """Extract bulleted event lines from a WikiShia day page."""
+def parse_hijri_month_page(wikitext: str) -> dict[int, list[str]]:
+    """Parse 'Historical Anniversaries of <Month>' into {day: [events]}."""
+    day_events: dict[int, list[str]] = {}
+    current_day: int | None = None
+
+    for line in wikitext.splitlines():
+        stripped = line.strip()
+        if not stripped:
+            continue
+
+        # Detect section headers like '== Jumada II 18 ==' or '=== Rajab 1 ==='
+        header_match = re.match(r"^=+\s*(.*?)\s*=+$", stripped)
+        if header_match:
+            header_text = header_match.group(1)
+            day_match = re.search(r"(\d{1,2})\s*$", header_text)
+            if day_match and not any(
+                skip in header_text.lower()
+                for skip in ("external", "note", "reference", "see also")
+            ):
+                current_day = int(day_match.group(1))
+                day_events.setdefault(current_day, [])
+            else:
+                current_day = None
+            continue
+
+        if current_day is None:
+            continue
+
+        # Skip wiki categories, templates, tables, and image embeds
+        if stripped.startswith(("[[Category:", "{{", "{|", "|", "!", "[[File:", "[[Image:")):
+            continue
+
+        cleaned = clean_wikitext(stripped.lstrip("*#:").strip())
+        if len(cleaned) > 8:
+            day_events[current_day].append(cleaned)
+
+    return day_events
+
+
+def extract_gregorian_events(wikitext: str) -> list[str]:
+    """Extract bulleted or year-prefixed event lines from Gregorian day pages."""
     events = []
     for line in wikitext.splitlines():
         stripped = line.strip()
-        if stripped.startswith("*") and not stripped.startswith("**"):
+        if stripped.startswith(("[[Category:", "{{", "{|", "|", "!", "==")):
+            continue
+        is_bullet = stripped.startswith("*") and not stripped.startswith("**")
+        is_year_line = bool(re.match(r"^\d{3,4}\s*(CE|BC|BCE)?\s*[-–—]", stripped))
+        if is_bullet or is_year_line:
             cleaned = clean_wikitext(stripped.lstrip("*").strip())
             if len(cleaned) > 8 and not cleaned.lower().startswith("category:"):
                 events.append(cleaned)
@@ -83,7 +126,7 @@ def fetch_pages_in_batches(titles: list[str], batch_size: int = 50) -> dict[str,
     return results
 
 
-def create_ics_event(summary: str, event_date: date, source_label: str) -> Event:
+def create_ics_event(summary: str, event_date: date, source_label: str, page_title: str) -> Event:
     """Create a deterministic all-day VEVENT."""
     ev = Event()
     uid_hash = hashlib.md5(f"{event_date.isoformat()}-{summary}".encode("utf-8")).hexdigest()
@@ -91,7 +134,10 @@ def create_ics_event(summary: str, event_date: date, source_label: str) -> Event
     ev.add("summary", summary)
     ev.add("dtstart", event_date)
     ev.add("dtend", event_date + timedelta(days=1))
-    ev.add("description", f"Source: WikiShia ({source_label})\nhttps://en.wikishia.net/view/{source_label.replace(' ', '_')}")
+    ev.add(
+        "description",
+        f"Source: WikiShia ({source_label})\nhttps://en.wikishia.net/view/{page_title.replace(' ', '_')}",
+    )
     return ev
 
 
@@ -107,17 +153,19 @@ def main():
     cal.add("x-wr-calname", CALENDAR_NAME)
     cal.add("x-wr-caldesc", f"Auto-updating WikiShia calendar (Hijri offset: {HIJRI_OFFSET_DAYS:+d} days).")
 
-    # 1. Fetch and process Hijri day pages
-    hijri_titles = [f"{month} {day}" for month in HIJRI_MONTHS for day in range(1, 31)]
-    hijri_pages = fetch_pages_in_batches(hijri_titles)
+    total_events = 0
+
+    # 1. Fetch and process the 12 consolidated Hijri monthly pages
+    hijri_page_titles = [f"Historical Anniversaries of {month}" for month in HIJRI_MONTHS]
+    hijri_pages = fetch_pages_in_batches(hijri_page_titles)
 
     for month_idx, month_name in enumerate(HIJRI_MONTHS, start=1):
-        for day in range(1, 31):
-            title = f"{month_name} {day}"
-            wikitext = hijri_pages.get(title)
-            if not wikitext:
-                continue
-            events = extract_events(wikitext)
+        page_title = f"Historical Anniversaries of {month_name}"
+        wikitext = hijri_pages.get(page_title)
+        if not wikitext:
+            continue
+        parsed_days = parse_hijri_month_page(wikitext)
+        for day, events in parsed_days.items():
             for h_year in hijri_years:
                 try:
                     g_date = Hijri(h_year, month_idx, day).to_gregorian()
@@ -125,7 +173,10 @@ def main():
                 except ValueError:
                     continue
                 for ev_text in events:
-                    cal.add_component(create_ics_event(f"[{day} {month_name}] {ev_text}", target_date, title))
+                    cal.add_component(
+                        create_ics_event(f"[{day} {month_name}] {ev_text}", target_date, f"{day} {month_name}", page_title)
+                    )
+                    total_events += 1
 
     # 2. Fetch and process Gregorian day pages
     if INCLUDE_GREGORIAN_EVENTS:
@@ -138,18 +189,21 @@ def main():
                 wikitext = greg_pages.get(title)
                 if not wikitext:
                     continue
-                events = extract_events(wikitext)
+                events = extract_gregorian_events(wikitext)
                 for g_year in current_greg_years:
                     try:
                         target_date = date(g_year, month_idx, day)
                     except ValueError:
                         continue
                     for ev_text in events:
-                        cal.add_component(create_ics_event(f"[Gregorian] {ev_text}", target_date, title))
+                        cal.add_component(
+                            create_ics_event(f"[Gregorian] {ev_text}", target_date, title, title)
+                        )
+                        total_events += 1
 
     with open(OUTPUT_FILE, "wb") as f:
         f.write(cal.to_ical())
-    print(f"Generated {OUTPUT_FILE} with hijri_offset_days={HIJRI_OFFSET_DAYS}")
+    print(f"Generated {OUTPUT_FILE} with {total_events} total events (hijri_offset_days={HIJRI_OFFSET_DAYS})")
 
 
 if __name__ == "__main__":
